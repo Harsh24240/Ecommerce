@@ -1,0 +1,35 @@
+========================================
+HOW TO ADD YOUR PRINTER IMAGE
+========================================
+
+1. Place your printer image file in THIS folder (the public folder)
+2. Name it exactly: printer-image.jpg
+   (or printer-image.png if it's a PNG file)
+
+3. Supported formats:
+   - .jpg / .jpeg (recommended)
+   - .png
+   - .webp
+
+4. Recommended image specs:
+   - Size: 1000x1000px or larger
+   - Square format works best
+   - File size: Under 500KB
+   - Background: White or transparent
+
+5. After adding the image:
+   - Save the file
+   - Refresh your browser
+   - The image will appear automatically!
+
+========================================
+CURRENT IMAGE PATH: /printer-image.jpg
+========================================
+
+If you use a different filename, update components/Hero.tsx:
+Change: src="/printer-image.jpg"
+To: src="/your-filename.jpg"
+
+========================================
+
+
